@@ -1,0 +1,607 @@
+{
+  "trades": [
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-11-05",
+      "price": 5.11,
+      "quantity": 150,
+      "user_note": "이더리움 현물 ETF 승인 기대감, 단기 상승 모멘텀 포착"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-11-07",
+      "price": 4.79,
+      "quantity": 20,
+      "user_note": "소폭 하락 시 추가 매수, 평단 낮추기"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-11-12",
+      "price": 4.34,
+      "quantity": 50,
+      "user_note": "추가 하락, 저점 분할매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-11-14",
+      "price": 5.28,
+      "quantity": 360,
+      "user_note": "반등 시그널, 코인베이스 호재 뉴스"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "SELL",
+      "trade_date": "2025-11-14",
+      "price": 5.22,
+      "quantity": 580,
+      "entry_price": 5.14,
+      "user_note": "당일 급등 후 단기 차익실현, 추가 상승 확신 없었음"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-11-20",
+      "price": 5.87,
+      "quantity": 150,
+      "user_note": "비트코인 사상 최고가 갱신, 알트코인 동반 상승 기대"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-11-21",
+      "price": 64.75,
+      "quantity": 1,
+      "user_note": "리밸런싱 소량 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "SELL",
+      "trade_date": "2025-11-21",
+      "price": 66.21,
+      "quantity": 16,
+      "entry_price": 59.18,
+      "user_note": "목표 수익률 달성, 연말 현금화"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-12-02",
+      "price": 63.98,
+      "quantity": 10,
+      "user_note": "이더리움 업그레이드 이슈, 재진입"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "SELL",
+      "trade_date": "2025-12-03",
+      "price": 51.75,
+      "quantity": 10,
+      "entry_price": 63.98,
+      "user_note": "급락 공포에 손절, 추가 하락 우려"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-12-18",
+      "price": 55.43,
+      "quantity": 20,
+      "user_note": "바닥 확인 후 재매수, 연말 랠리 기대"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-12-23",
+      "price": 49.76,
+      "quantity": 6,
+      "user_note": "추가 하락 시 분할매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NVDA",
+      "action": "BUY",
+      "trade_date": "2025-12-23",
+      "price": 183.39,
+      "quantity": 2,
+      "user_note": "AI 반도체 섹터 낙관, 연말 포트폴리오 다각화"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ORCL",
+      "action": "BUY",
+      "trade_date": "2025-12-23",
+      "price": 198.10,
+      "quantity": 2,
+      "user_note": "클라우드 AI 수혜 기대, 실적 서프라이즈 기록 중"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ORCL",
+      "action": "SELL",
+      "trade_date": "2025-12-24",
+      "price": 195.71,
+      "quantity": 2,
+      "entry_price": 198.10,
+      "user_note": "연말 포지션 정리, 소폭 손실이지만 현금 필요"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NVDA",
+      "action": "BUY",
+      "trade_date": "2025-12-24",
+      "price": 187.72,
+      "quantity": 1,
+      "user_note": "추가 매수, AI 인프라 장기 투자 관점"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "BUY",
+      "trade_date": "2025-12-30",
+      "price": 51.27,
+      "quantity": 2,
+      "user_note": "연말 마지막 소량 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "SELL",
+      "trade_date": "2026-01-03",
+      "price": 44.07,
+      "quantity": 14,
+      "entry_price": 53.91,
+      "user_note": "연초 큰 하락, 더 빠지기 전에 일부 손절"
+    },
+    {
+      "user_id": "default",
+      "ticker": "ETHD",
+      "action": "SELL",
+      "trade_date": "2026-01-05",
+      "price": 42.94,
+      "quantity": 14,
+      "entry_price": 53.91,
+      "user_note": "추가 하락 지속, 나머지도 손절 결정"
+    },
+    {
+      "user_id": "default",
+      "ticker": "GLDM",
+      "action": "BUY",
+      "trade_date": "2026-01-05",
+      "price": 87.80,
+      "quantity": 5,
+      "user_note": "ETHD 손절 자금으로 안전자산 금 ETF로 이동"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NKE",
+      "action": "BUY",
+      "trade_date": "2026-01-05",
+      "price": 63.42,
+      "quantity": 7,
+      "user_note": "52주 저점 근처, 실적 회복 기대"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NVDA",
+      "action": "BUY",
+      "trade_date": "2026-01-05",
+      "price": 191.05,
+      "quantity": 1,
+      "user_note": "AI 사이클 초입, 추가 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-01-05",
+      "price": 12.96,
+      "quantity": 30,
+      "user_note": "비트코인 현물 ETF 자금 유입 기대"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "trade_date": "2026-01-13",
+      "price": 184.76,
+      "quantity": 2,
+      "entry_price": 186.38,
+      "user_note": "딥시크 쇼크로 AI 반도체 급락, 겁나서 손절"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NKE",
+      "action": "BUY",
+      "trade_date": "2026-01-13",
+      "price": 66.87,
+      "quantity": 3,
+      "user_note": "실적 발표 전 추가 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-01-13",
+      "price": 12.88,
+      "quantity": 8,
+      "user_note": "비트코인 조정 시 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "trade_date": "2026-01-14",
+      "price": 184.84,
+      "quantity": 2,
+      "entry_price": 186.38,
+      "user_note": "전날 분할 손절 이어서 나머지 정리"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-01-14",
+      "price": 12.92,
+      "quantity": 5,
+      "user_note": "소량 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-01-15",
+      "price": 13.57,
+      "quantity": 27,
+      "user_note": "비트코인 반등 시그널, 적극 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NKE",
+      "action": "SELL",
+      "trade_date": "2026-01-21",
+      "price": 63.41,
+      "quantity": 2,
+      "entry_price": 64.45,
+      "user_note": "실적 기대 소폭 하락, 일부 정리"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-01-22",
+      "price": 12.38,
+      "quantity": 7,
+      "user_note": "추가 조정 시 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "NKE",
+      "action": "SELL",
+      "trade_date": "2026-01-22",
+      "price": 63.09,
+      "quantity": 8,
+      "entry_price": 64.45,
+      "user_note": "실적 부진 확인, 나머지 전량 손절"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-02-02",
+      "price": 10.72,
+      "quantity": 4,
+      "user_note": "추가 조정, 소량 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "GLDM",
+      "action": "SELL",
+      "trade_date": "2026-02-05",
+      "price": 96.57,
+      "quantity": 2,
+      "entry_price": 92.31,
+      "user_note": "소폭 수익, SBIT 매수 자금 마련"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-02-05",
+      "price": 9.88,
+      "quantity": 19,
+      "user_note": "BITO 저점 공략, 반등 기대"
+    },
+    {
+      "user_id": "default",
+      "ticker": "GLDM",
+      "action": "SELL",
+      "trade_date": "2026-02-06",
+      "price": 95.28,
+      "quantity": 5,
+      "entry_price": 92.31,
+      "user_note": "금 추가 차익실현, 방향 전환"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "SELL",
+      "trade_date": "2026-02-06",
+      "price": 8.81,
+      "quantity": 100,
+      "entry_price": 12.40,
+      "user_note": "비트코인 급락 공포, 대규모 패닉셀"
+    },
+    {
+      "user_id": "default",
+      "ticker": "SBIT",
+      "action": "BUY",
+      "trade_date": "2026-02-06",
+      "price": 72.64,
+      "quantity": 18,
+      "user_note": "BITO 손절 후 인버스 ETF로 전환, 추가 하락에 베팅"
+    },
+    {
+      "user_id": "default",
+      "ticker": "SBIT",
+      "action": "BUY",
+      "trade_date": "2026-02-09",
+      "price": 61.68,
+      "quantity": 4,
+      "user_note": "추가 하락 기대, 분할 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "SBIT",
+      "action": "BUY",
+      "trade_date": "2026-02-10",
+      "price": 62.86,
+      "quantity": 2,
+      "user_note": "소량 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "SBIT",
+      "action": "BUY",
+      "trade_date": "2026-02-11",
+      "price": 64.90,
+      "quantity": 1,
+      "user_note": "포지션 유지"
+    },
+    {
+      "user_id": "default",
+      "ticker": "SBIT",
+      "action": "BUY",
+      "trade_date": "2026-02-13",
+      "price": 67.38,
+      "quantity": 1,
+      "user_note": "소량 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "SBIT",
+      "action": "BUY",
+      "trade_date": "2026-02-19",
+      "price": 65.71,
+      "quantity": 1,
+      "user_note": "소량 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "SBIT",
+      "action": "BUY",
+      "trade_date": "2026-02-27",
+      "price": 62.34,
+      "quantity": 1,
+      "user_note": "마지막 소량 추가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "SBIT",
+      "action": "SELL",
+      "trade_date": "2026-03-04",
+      "price": 51.89,
+      "quantity": 28,
+      "entry_price": 69.29,
+      "user_note": "비트코인 예상과 반대로 반등, 인버스 손실 더 커지기 전에 전량 정리"
+    },
+    {
+      "user_id": "default",
+      "ticker": "AAPL",
+      "action": "BUY",
+      "trade_date": "2026-04-17",
+      "price": 269.81,
+      "quantity": 1,
+      "user_note": "관세 이슈 급락, 장기 보유 목적 저가 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "TSLA",
+      "action": "BUY",
+      "trade_date": "2026-04-17",
+      "price": 406.35,
+      "quantity": 1,
+      "user_note": "자율주행 FSD 모멘텀, 바닥 확인 후 진입. 혁신 기업이라는 생각과 함께 장기적으로 들고갈 기업 중 하나라고 생각 후 한 주 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "MSFT",
+      "action": "BUY",
+      "trade_date": "2026-04-17",
+      "price": 430.31,
+      "quantity": 1,
+      "user_note": "AI 클라우드 1위, 관세와 무관한 안정적 종목. 매우 많은 하락으로 -50%에 해당하는 하락 이후 어느정도 반등을 기대하며 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-04-23",
+      "price": 10.88,
+      "quantity": 12,
+      "user_note": "비트코인 반등 시작, 재진입"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-04-27",
+      "price": 10.85,
+      "quantity": 18,
+      "user_note": "횡보하고 있기에 추가 매수를 통해 상승한다면 먹을 이득에 대해서 고민하고 수량을 늘림. 시드를 늘리기 위한 추가매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "AAPL",
+      "action": "BUY",
+      "trade_date": "2026-05-01",
+      "price": 282.96,
+      "quantity": 1,
+      "user_note": "실적 양호, 안정적인 기업 선호. 반도체 기업이라고 해도 결국 Cash cow에 해당하는 기업이 좋을 것 같다는 확신에 추가 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "BUY",
+      "trade_date": "2026-05-04",
+      "price": 11.01,
+      "quantity": 32,
+      "user_note": "미중 관세 협상 기대 랠리, 비트코인 동반 상승, 클래러티 법안의 기대감"
+    },
+    {
+      "user_id": "default",
+      "ticker": "DRAM",
+      "action": "BUY",
+      "trade_date": "2026-05-06",
+      "price": 46.81,
+      "quantity": 1,
+      "user_note": "AI 서버 D램 수요 급증 뉴스, 반도체 ETF 진입"
+    },
+    {
+      "user_id": "default",
+      "ticker": "DRAM",
+      "action": "BUY",
+      "trade_date": "2026-05-11",
+      "price": 54.72,
+      "quantity": 1,
+      "user_note": "상승 모멘텀 지속, 추가 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "MSFT",
+      "action": "SELL",
+      "trade_date": "2026-05-12",
+      "price": 410.72,
+      "quantity": 1,
+      "entry_price": 430.31,
+      "user_note": "소폭 하락 시 손절, DRAM·TSLA 매수 자금"
+    },
+    {
+      "user_id": "default",
+      "ticker": "TSLA",
+      "action": "BUY",
+      "trade_date": "2026-05-12",
+      "price": 440.59,
+      "quantity": 1,
+      "user_note": "로보택시 발표 기대, 추가 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "DRAM",
+      "action": "BUY",
+      "trade_date": "2026-05-12",
+      "price": 55.82,
+      "quantity": 1,
+      "user_note": "D램 가격 상승 지속, 추가. 한국장에서 삼성전자와 SK하이닉스의 지속적인 급격한 상승과 반도체에 대한 기업들의 추가적인 투자"
+    },
+    {
+      "user_id": "default",
+      "ticker": "DRAM",
+      "action": "BUY",
+      "trade_date": "2026-05-14",
+      "price": 54.41,
+      "quantity": 2,
+      "user_note": "추가적인 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "BITO",
+      "action": "SELL",
+      "trade_date": "2026-05-14",
+      "price": 10.82,
+      "quantity": 62,
+      "entry_price": 10.94,
+      "user_note": "비트코인 횡보, 소폭 손실로 정리 후 DRAM 집중. 주식의 상승으로 인해 비트코인의 추가 상승 여력이 적다고 판단"
+    },
+    {
+      "user_id": "default",
+      "ticker": "TSLA",
+      "action": "BUY",
+      "trade_date": "2026-05-14",
+      "price": 450.70,
+      "quantity": 1,
+      "user_note": "소폭 하락으로 인해 물타기 겸 추가 매수"
+    },
+    {
+      "user_id": "default",
+      "ticker": "AAPL",
+      "action": "BUY",
+      "trade_date": "2026-05-23",
+      "price": 309.90,
+      "quantity": 1,
+      "user_note": "WWDC 기대감, 추가 매수. 너무 급격한 장에 좀 안정적인 기업을 가지고 있어야 하겠다는 생각. 장기적으로 보면 결국 안정적인걸 들고가야 하지 않나 생각"
+    },
+    {
+      "user_id": "default",
+      "ticker": "DRAM",
+      "action": "BUY",
+      "trade_date": "2026-05-26",
+      "price": 58.92,
+      "quantity": 8,
+      "user_note": "AI 데이터센터 수요 강세 뉴스, 적극 추가. 지속적으로 매우 가파르게 추가적인 상승과 한국 시장의 상승 여력의 증가"
+    },
+    {
+      "user_id": "default",
+      "ticker": "DRAM",
+      "action": "SELL",
+      "trade_date": "2026-06-05",
+      "price": 61.05,
+      "quantity": 2,
+      "entry_price": 56.73,
+      "user_note": "단기 목표가 달성, 일부 차익실현"
+    },
+    {
+      "user_id": "default",
+      "ticker": "AAPL",
+      "action": "SELL",
+      "trade_date": "2026-06-18",
+      "price": 297.96,
+      "quantity": 1,
+      "entry_price": 287.55,
+      "user_note": "WWDC 호재 반영 후 단기 고점 판단, 차익실현"
+    },
+    {
+      "user_id": "default",
+      "ticker": "DRAM",
+      "action": "BUY",
+      "trade_date": "2026-06-18",
+      "price": 74.74,
+      "quantity": 2,
+      "user_note": "지금은 강력한 상승장에서 주도주로써의 역할로 쏠림 현상이 있다고 판단하였고 한동안은 이어질 것으로 기대하며 지속적인 매수와, 반도체 상승세 지속 전망을 희망하며 매수 진행"
+    }
+  ]
+}

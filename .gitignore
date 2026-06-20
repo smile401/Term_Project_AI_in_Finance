@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# DB (로컬 데이터 — 공유 불필요)
+data/*.db
+data/mirrorinvest.db
+
+# 캐시 (런타임 생성 파일)
+data/cache/*.json
+data/cache/price/*.json
+
+# 환경변수 (API 키 포함 — 절대 커밋 금지)
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

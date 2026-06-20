@@ -1,0 +1,12 @@
+flask>=3.0
+flask-cors>=4.0
+openai>=1.30          # OpenRouter는 OpenAI 호환 API 사용
+anthropic>=0.40       # USE_OPENROUTER=false 일 때 fallback
+langgraph>=0.2
+langchain-core>=0.2
+finnhub-python>=2.4
+pandas>=2.0
+numpy>=1.26
+sentence-transformers>=3.0
+scikit-learn>=1.4
+python-dotenv>=1.0
