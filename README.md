@@ -312,6 +312,92 @@ mirrorinvest/
 
 ---
 
+---
+
+## 3-Arm 백테스트 실험 (experiment/)
+
+> 보고서 지표용 독립 실험 모듈. `mirrorinvest/` 시스템을 **수정하지 않고** import만 사용.
+
+### 실험 목적
+
+| Arm | 전략 | 목적 |
+|-----|------|------|
+| **A** | AI 에이전트 (5-phase 파이프라인) | AI 코칭의 직접 효과 측정 |
+| **B** | 페르소나 (사용자 행동 패턴 모사) | 행동편향의 경제적 비용 측정 |
+| **C** | Buy & Hold | 시장 기준선 |
+
+- **AAPL (Warm Start)**: 직접 거래 이력으로 페르소나 RAG 작동
+- **COKE (Cold Start)**: 타 종목 이력으로 투자 스타일 추론 → "데이터 축적 가치" 검증
+
+### 추가 패키지 설치
+
+```powershell
+# mirrorinvest 가상환경 활성화 후
+pip install matplotlib
+```
+
+### 실험 실행
+
+```powershell
+# Term_Project 폴더에서 실행
+cd c:\Users\Administrator\Desktop\AI_Finance\Term_Project
+
+# 기본 실행 (AAPL + COKE, 2026-05-01 ~ 06-10, 월·목 리밸런싱)
+python -m experiment.run_experiment
+
+# 옵션 지정
+python -m experiment.run_experiment --tickers AAPL COKE --start 2026-05-01 --end 2026-06-10
+
+# 캐시 무시하고 LLM 재실행 (시간 오래 걸림 — 종목당 최대 26회 LLM 호출)
+python -m experiment.run_experiment --no-cache
+
+# 기존 결과로 차트만 재생성
+python -m experiment.run_experiment --chart-only
+
+# 차트 생략하고 수치만 확인
+python -m experiment.run_experiment --no-chart
+```
+
+### 출력 파일
+
+```
+Term_Project/experiment/
+├── results/
+│   ├── AAPL_result.json          # AAPL 전체 수치 결과
+│   ├── COKE_result.json          # COKE 전체 수치 결과
+│   └── cache/                    # LLM 파이프라인 캐시 (재실행 시 재사용)
+│       ├── AAPL_2026-05-04_pipeline.json
+│       └── ...
+└── output/
+    ├── experiment_summary.png    # 4-패널 합성 요약 차트
+    ├── AAPL_comparison.png       # AAPL 3-arm 누적 수익률
+    ├── COKE_comparison.png       # COKE 3-arm 누적 수익률
+    ├── signal_alignment.png      # Warm vs Cold Start 신호 일치율
+    └── decision_timeline.png     # 결정 타임라인 히트맵
+```
+
+### 성과 지표 (터미널 출력 예시)
+
+```
+──────────────────────────────────────────────────────────────
+  AAPL 성과 요약
+  지표                   AI 에이전트     페르소나     Buy&Hold
+  ──────────────────────────────────────────────────────────
+  누적 수익률             +3.21%      -1.05%       +2.10%
+  Sharpe Ratio            1.2450      -0.3200       0.8900
+  MDD                      2.10%       5.40%        2.10%
+  변동성(연율)             0.1820       0.2340       0.1820
+```
+
+### 기존 시스템과의 격리
+
+- `experiment/` 는 `mirrorinvest/`의 Python 모듈만 import
+- 공유 DB(`mirrorinvest.db`)는 **읽기 전용** (`get_trades()` 조회만 사용)
+- LLM 캐시는 `experiment/results/cache/`에 별도 저장 (mirrorinvest 캐시와 분리)
+- `mirrorinvest/` 내 어떤 파일도 수정하지 않음
+
+---
+
 ## 자주 발생하는 문제
 
 **`ModuleNotFoundError: No module named 'finnhub'`**
